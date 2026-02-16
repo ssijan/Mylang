@@ -1,0 +1,13 @@
+n = input "enter a number ";
+
+for i=0;i<= n;i++{
+    print i;
+    print " ";
+    if (i==n) {
+        println "";
+    }
+}
+
+ x=3;
+ println x;
+ print x/0;
